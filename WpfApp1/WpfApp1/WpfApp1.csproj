@@ -107,5 +107,35 @@
     <Resource Include="wet.jpg" />
     <Resource Include="yougonnaeatthosetwinks.jpg" />
   </ItemGroup>
+  <ItemGroup>
+    <Resource Include="beef.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="bitch.jpg" />
+    <Resource Include="keepup.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="blonde.jpg" />
+    <Resource Include="brain.jpg" />
+    <Resource Include="brick.jpg" />
+    <Resource Include="Busts_Shroud.jpg" />
+    <Resource Include="douple.jpg" />
+    <Resource Include="eq.jpg" />
+    <Resource Include="Galen.jpg" />
+    <Resource Include="granny.jpg" />
+    <Resource Include="Lana.jpg" />
+    <Resource Include="lightningcuck.jpg" />
+    <Resource Include="mechaagain.jpg" />
+    <Resource Include="ponpon.jpg" />
+    <Resource Include="sonartendrugi.jpg" />
+    <Resource Include="sweet.jpg" />
+    <Resource Include="toxic.jpg" />
+    <Resource Include="vander.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="happy.jpg" />
+    <Resource Include="mandy.jpg" />
+    <Resource Include="mecha.jpg" />
+  </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>
